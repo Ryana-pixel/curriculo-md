@@ -1,1 +1,1 @@
-# curriculo-md
+# curriculo
